@@ -3,3 +3,4 @@ objective is to build out main.py to account for updates over 5 years:
 	- copying main.py to vo.py 
 	- connecting with my creds
 	- printing success or not
+commiting from cmd not ubuntu
